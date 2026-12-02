@@ -36,11 +36,11 @@
   <summary>:zap: Github activity</summary> 
    
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#387](https://github.com/koaning/wigglystuff/issues/387) in [koaning/wigglystuff](https://github.com/koaning/wigglystuff)
-2. ❗ Opened issue [#387](https://github.com/koaning/wigglystuff/issues/387) in [koaning/wigglystuff](https://github.com/koaning/wigglystuff)
-3. 🗣 Commented on [#367](https://github.com/jobisoft/EAS-4-TbSync/issues/367#issuecomment-6660908382) in [jobisoft/EAS-4-TbSync](https://github.com/jobisoft/EAS-4-TbSync)
-4. ❗ Opened issue [#1](https://github.com/pythagoras-dev/persidict/issues/1) in [pythagoras-dev/persidict](https://github.com/pythagoras-dev/persidict)
-5. 💪 Opened PR [#3](https://github.com/MaKaNu/snipeit-watcher/pull/3) in [MaKaNu/snipeit-watcher](https://github.com/MaKaNu/snipeit-watcher)
+1. ❗ Opened issue [#77](https://github.com/leftwm/leftwm-community-themes/issues/77) in [leftwm/leftwm-community-themes](https://github.com/leftwm/leftwm-community-themes)
+2. 🗣 Commented on [#76](https://github.com/leftwm/leftwm-community-themes/pull/76#issuecomment-7315405619) in [leftwm/leftwm-community-themes](https://github.com/leftwm/leftwm-community-themes)
+3. ❌ Closed PR [#76](https://github.com/leftwm/leftwm-community-themes/pull/76) in [leftwm/leftwm-community-themes](https://github.com/leftwm/leftwm-community-themes)
+4. 💪 Opened PR [#76](https://github.com/leftwm/leftwm-community-themes/pull/76) in [leftwm/leftwm-community-themes](https://github.com/leftwm/leftwm-community-themes)
+5. ℹ️ Labeled issue [#387](https://github.com/koaning/wigglystuff/issues/387) in [koaning/wigglystuff](https://github.com/koaning/wigglystuff)
 <!--END_SECTION:activity-->
    
 </details>
