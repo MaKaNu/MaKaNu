@@ -36,11 +36,11 @@
   <summary>:zap: Github activity</summary> 
    
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#77](https://github.com/leftwm/leftwm-community-themes/issues/77) in [leftwm/leftwm-community-themes](https://github.com/leftwm/leftwm-community-themes)
-2. 🗣 Commented on [#76](https://github.com/leftwm/leftwm-community-themes/pull/76#issuecomment-7315405619) in [leftwm/leftwm-community-themes](https://github.com/leftwm/leftwm-community-themes)
-3. ❌ Closed PR [#76](https://github.com/leftwm/leftwm-community-themes/pull/76) in [leftwm/leftwm-community-themes](https://github.com/leftwm/leftwm-community-themes)
-4. 💪 Opened PR [#76](https://github.com/leftwm/leftwm-community-themes/pull/76) in [leftwm/leftwm-community-themes](https://github.com/leftwm/leftwm-community-themes)
-5. ℹ️ Labeled issue [#387](https://github.com/koaning/wigglystuff/issues/387) in [koaning/wigglystuff](https://github.com/koaning/wigglystuff)
+1. 🗣 Commented on [#264](https://github.com/gantsign/ansible-role-visual-studio-code/pull/264#issuecomment-7912795820) in [gantsign/ansible-role-visual-studio-code](https://github.com/gantsign/ansible-role-visual-studio-code)
+2. 🗣 Commented on [#4004](https://github.com/phpipam/phpipam/issues/4004#issuecomment-7912646170) in [phpipam/phpipam](https://github.com/phpipam/phpipam)
+3. ❗ Opened issue [#77](https://github.com/leftwm/leftwm-community-themes/issues/77) in [leftwm/leftwm-community-themes](https://github.com/leftwm/leftwm-community-themes)
+4. 🗣 Commented on [#76](https://github.com/leftwm/leftwm-community-themes/pull/76#issuecomment-7315405619) in [leftwm/leftwm-community-themes](https://github.com/leftwm/leftwm-community-themes)
+5. ❌ Closed PR [#76](https://github.com/leftwm/leftwm-community-themes/pull/76) in [leftwm/leftwm-community-themes](https://github.com/leftwm/leftwm-community-themes)
 <!--END_SECTION:activity-->
    
 </details>
