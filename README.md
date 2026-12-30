@@ -36,11 +36,11 @@
   <summary>:zap: Github activity</summary> 
    
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#264](https://github.com/gantsign/ansible-role-visual-studio-code/pull/264#issuecomment-7950824298) in [gantsign/ansible-role-visual-studio-code](https://github.com/gantsign/ansible-role-visual-studio-code)
-2. 🗣 Commented on [#264](https://github.com/gantsign/ansible-role-visual-studio-code/pull/264#issuecomment-7912795820) in [gantsign/ansible-role-visual-studio-code](https://github.com/gantsign/ansible-role-visual-studio-code)
-3. 🗣 Commented on [#4004](https://github.com/phpipam/phpipam/issues/4004#issuecomment-7912646170) in [phpipam/phpipam](https://github.com/phpipam/phpipam)
-4. ❗ Opened issue [#77](https://github.com/leftwm/leftwm-community-themes/issues/77) in [leftwm/leftwm-community-themes](https://github.com/leftwm/leftwm-community-themes)
-5. 🗣 Commented on [#76](https://github.com/leftwm/leftwm-community-themes/pull/76#issuecomment-7315405619) in [leftwm/leftwm-community-themes](https://github.com/leftwm/leftwm-community-themes)
+1. 🗣 Commented on [#9](https://github.com/srl-labs/netbox-nrx-clab/issues/9#issuecomment-8230783810) in [srl-labs/netbox-nrx-clab](https://github.com/srl-labs/netbox-nrx-clab)
+2. 🚀 Published release [Lab for netbox 4.7.7](https://github.com/MaKaNu/netbox-nrx-clab/releases/tag/4.7.7) in [MaKaNu/netbox-nrx-clab](https://github.com/MaKaNu/netbox-nrx-clab)
+3. 🎉 Merged PR [#1](https://github.com/MaKaNu/netbox-nrx-clab/pull/1) in [MaKaNu/netbox-nrx-clab](https://github.com/MaKaNu/netbox-nrx-clab)
+4. 💪 Opened PR [#1](https://github.com/MaKaNu/netbox-nrx-clab/pull/1) in [MaKaNu/netbox-nrx-clab](https://github.com/MaKaNu/netbox-nrx-clab)
+5. ❗ Opened issue [#3714](https://github.com/srl-labs/containerlab/issues/3714) in [srl-labs/containerlab](https://github.com/srl-labs/containerlab)
 <!--END_SECTION:activity-->
    
 </details>
