@@ -36,11 +36,11 @@
   <summary>:zap: Github activity</summary> 
    
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#9](https://github.com/srl-labs/netbox-nrx-clab/issues/9#issuecomment-8230783810) in [srl-labs/netbox-nrx-clab](https://github.com/srl-labs/netbox-nrx-clab)
-2. 🚀 Published release [Lab for netbox 4.7.7](https://github.com/MaKaNu/netbox-nrx-clab/releases/tag/4.7.7) in [MaKaNu/netbox-nrx-clab](https://github.com/MaKaNu/netbox-nrx-clab)
-3. 🎉 Merged PR [#1](https://github.com/MaKaNu/netbox-nrx-clab/pull/1) in [MaKaNu/netbox-nrx-clab](https://github.com/MaKaNu/netbox-nrx-clab)
-4. 💪 Opened PR [#1](https://github.com/MaKaNu/netbox-nrx-clab/pull/1) in [MaKaNu/netbox-nrx-clab](https://github.com/MaKaNu/netbox-nrx-clab)
-5. ❗ Opened issue [#3714](https://github.com/srl-labs/containerlab/issues/3714) in [srl-labs/containerlab](https://github.com/srl-labs/containerlab)
+1. 💪 Opened PR [#17](https://github.com/srl-labs/netbox-nrx-clab/pull/17) in [srl-labs/netbox-nrx-clab](https://github.com/srl-labs/netbox-nrx-clab)
+2. 🗣 Commented on [#9](https://github.com/srl-labs/netbox-nrx-clab/issues/9#issuecomment-8230783810) in [srl-labs/netbox-nrx-clab](https://github.com/srl-labs/netbox-nrx-clab)
+3. 🚀 Published release [Lab for netbox 4.7.7](https://github.com/MaKaNu/netbox-nrx-clab/releases/tag/4.7.7) in [MaKaNu/netbox-nrx-clab](https://github.com/MaKaNu/netbox-nrx-clab)
+4. 🎉 Merged PR [#1](https://github.com/MaKaNu/netbox-nrx-clab/pull/1) in [MaKaNu/netbox-nrx-clab](https://github.com/MaKaNu/netbox-nrx-clab)
+5. 💪 Opened PR [#1](https://github.com/MaKaNu/netbox-nrx-clab/pull/1) in [MaKaNu/netbox-nrx-clab](https://github.com/MaKaNu/netbox-nrx-clab)
 <!--END_SECTION:activity-->
    
 </details>
